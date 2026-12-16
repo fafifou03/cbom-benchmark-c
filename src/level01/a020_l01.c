@@ -1,0 +1,4 @@
+static void a020_l01(void) {
+    REQUIRE(digest_vector(EVP_MD_fetch(NULL, "RIPEMD160", NULL),
+                          "8eb208f7e05d987a9b044a8e98c6b087f15a0bfc"));
+}
